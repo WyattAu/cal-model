@@ -1,0 +1,14 @@
+# cal-model
+
+> A2L calibration data model and session layer: characteristic binding, COMPU_METHOD conversions, limit validation, curve calibration. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [cal-model](https://docs.rs/cal-model): v0.1.2, A2L calibration data model and session layer: characteristic binding, COMPU_METHOD conversions, limit validation, curve calibration
+
+## Docs
+
+- [cal-model site](https://cal-model.wyattau.com/)
+- [Source](https://github.com/WyattAu/cal-model)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)

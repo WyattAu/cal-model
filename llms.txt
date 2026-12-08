@@ -12,3 +12,11 @@
 - [Source](https://github.com/WyattAu/cal-model)
 - [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
 - [Estate tools](https://tools.wyattau.com/)
+
+## Related estate sites
+
+- [dsp-spectral](https://dsp-spectral.wyattau.com/): same estate area, Spectral audio analysis and restoration; publishes dsp-spectral. Added 2026-10-0
+- [a2l-parse](https://a2l-parse.wyattau.com/): same estate area, ASAP2/A2L parser.
+- [api-types](https://api-types.wyattau.com/): same estate area, Shared API types.
+- [app-error](https://app-error.wyattau.com/): same estate area, Publishes error-classify + derive.
+- [audiobook-core](https://audiobook-core.wyattau.com/): same estate area, Audiobook domain model over id3-core + mp4-core. Published 2026-10-21 (by concur
